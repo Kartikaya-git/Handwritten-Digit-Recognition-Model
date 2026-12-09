@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import os
 
 cwd = os.getcwd()
-new_folder = "/Users/kartikayasrivastava/Desktop/Digit_24oct"  
+new_folder = "/Users/kartikayasrivastava/Desktop/Projects/ml-basics/mnist-digit-from-scratch"  
 os.chdir(new_folder)
 
 (x_train, y_train), (x_test, y_test) = mnist.load_data()

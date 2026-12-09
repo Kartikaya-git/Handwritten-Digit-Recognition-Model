@@ -19,7 +19,7 @@ transform = transforms.Compose([
 ])
 
 # Path to custom image
-image_path = "/Users/kartikayasrivastava/Desktop/Digit_24oct/digits/four.jpg"  # <-- Change this to your image path
+image_path = "/Users/kartikayasrivastava/Desktop/Projects/ml-basics/mnist-digit-from-scratch/digits/four.jpg"  # <-- Change this to your image path
 image = Image.open(image_path)
 image = transform(image).unsqueeze(0)  # Add batch dimension
 

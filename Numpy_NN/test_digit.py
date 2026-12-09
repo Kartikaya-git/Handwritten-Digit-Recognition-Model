@@ -57,12 +57,12 @@ def preprocess_image_cv(image_path):
 
 
 
-data = np.load("/Users/kartikayasrivastava/Desktop/Digit_24oct/mnist_weights1.npz")
+data = np.load("/Users/kartikayasrivastava/Desktop/Projects/ml-basics/mnist-digit-from-scratch/mnist_weights1.npz")
 w1 = data["w1"]
 b1 = data["b1"]
 w2 = data["w2"]
 b2 = data["b2"]
-x_input = preprocess_image_cv('/Users/kartikayasrivastava/Desktop/Digit_24oct/digits/one.jpg')
+x_input = preprocess_image_cv('/Users/kartikayasrivastava/Desktop/Projects/ml-basics/mnist-digit-from-scratch/digits/one.jpg')
 _, _, _, a2 = forward_prop(w1, b1, w2, b2, x_input)
 predicted_digit = np.argmax(a2)
 confidence = a2[predicted_digit, 0] * 100
